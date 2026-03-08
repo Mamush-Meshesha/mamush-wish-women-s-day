@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Roboto", sans-serif;
+  --color-primary-soft: #fdf2f8;
+  --color-primary-dark: #be185d;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fdf2f8;
+  /* Very soft pinkish background */
+  overflow: hidden;
+  font-family: var(--font-sans);
+}
+
+@keyframes smoky-shake {
+  0% {
+    transform: translate(0, 0);
+    text-shadow: 0 0 2px rgba(190, 24, 93, 0.4);
+  }
+
+  25% {
+    transform: translate(-1.5px, 1px);
+    text-shadow: 0 0 10px rgba(190, 24, 93, 0.7);
+  }
+
+  50% {
+    transform: translate(1px, -1.5px);
+    text-shadow: 0 0 4px rgba(190, 24, 93, 0.5);
+  }
+
+  75% {
+    transform: translate(1.5px, 1.5px);
+    text-shadow: 0 0 12px rgba(190, 24, 93, 0.8);
+  }
+
+  100% {
+    transform: translate(0, 0);
+    text-shadow: 0 0 2px rgba(190, 24, 93, 0.4);
+  }
+}
+
+.animate-smoky-shake {
+  animation: smoky-shake 0.4s infinite ease-in-out;
+}
